@@ -1,0 +1,718 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9C6D25B2-8725-4396-B0D6-FFDA7836C617}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>_9242_Yr14_Coursework</RootNamespace>
+    <AssemblyName>9242-Yr14-Coursework</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1620.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1620.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1620.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1620.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1620.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\Access Class\Accessclass.cs" />
+    <Compile Include="Classes\Access Class\BookingDetails.cs" />
+    <Compile Include="Classes\Access Class\BreakfastDetails.cs" />
+    <Compile Include="Classes\Access Class\CourseDetails.cs" />
+    <Compile Include="Classes\Access Class\CustomerDetails.cs" />
+    <Compile Include="Classes\Access Class\Guest.cs" />
+    <Compile Include="Classes\Access Class\InvoiceDetails.cs" />
+    <Compile Include="Classes\Access Class\PodDetails.cs" />
+    <Compile Include="Classes\Access Class\Problems.cs" />
+    <Compile Include="Classes\Model Classes\MBooking.cs" />
+    <Compile Include="Classes\Model Classes\MBreakfast.cs" />
+    <Compile Include="Classes\Model Classes\MCourse.cs" />
+    <Compile Include="Classes\Model Classes\MCourseType.cs" />
+    <Compile Include="Classes\Model Classes\MCustomer.cs" />
+    <Compile Include="Classes\Model Classes\MInvoice.cs" />
+    <Compile Include="Classes\Model Classes\MLogin.cs" />
+    <Compile Include="Classes\Model Classes\MPod.cs" />
+    <Compile Include="Classes\Model Classes\MPony.cs" />
+    <Compile Include="Classes\Model Classes\MStaff.cs" />
+    <Compile Include="Classes\System Classes\DBConneciton.cs" />
+    <Compile Include="DMooreDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet11.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet11.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet12.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet12.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet13.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet13.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet14.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet14.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet15.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet15.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet16.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet16.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet17.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet17.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet18.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet18.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet19.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet19.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet20.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet20.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DMooreDataSet9.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DMooreDataSet9.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmBooking.Designer.cs">
+      <DependentUpon>frmBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmBreakfast.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmBreakfast.Designer.cs">
+      <DependentUpon>frmBreakfast.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmFinance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmFinance.Designer.cs">
+      <DependentUpon>frmFinance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmMainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmMainMenu.Designer.cs">
+      <DependentUpon>frmMainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmManageBookings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmManageBookings.Designer.cs">
+      <DependentUpon>frmManageBookings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmPendingBookings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmPendingBookings.Designer.cs">
+      <DependentUpon>frmPendingBookings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmPods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmPods.Designer.cs">
+      <DependentUpon>frmPods.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmrecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmrecords.Designer.cs">
+      <DependentUpon>frmrecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSplashScreen.Designer.cs">
+      <DependentUpon>frmSplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSC.Designer.cs">
+      <DependentUpon>frmSC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\livenotifications.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\livenotifications.Designer.cs">
+      <DependentUpon>livenotifications.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Invoice1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Invoice1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Invoice3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Invoice3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Classes\Access Class\Staffdetails.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <EmbeddedResource Include="Forms\frmBooking.resx">
+      <DependentUpon>frmBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmBreakfast.resx">
+      <DependentUpon>frmBreakfast.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmFinance.resx">
+      <DependentUpon>frmFinance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmMainMenu.resx">
+      <DependentUpon>frmMainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmManageBookings.resx">
+      <DependentUpon>frmManageBookings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmPendingBookings.resx">
+      <DependentUpon>frmPendingBookings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmPods.resx">
+      <DependentUpon>frmPods.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmrecords.resx">
+      <DependentUpon>frmrecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSplashScreen.resx">
+      <DependentUpon>frmSplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSC.resx">
+      <DependentUpon>frmSC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\livenotifications.resx">
+      <DependentUpon>livenotifications.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report2.rdlc" />
+    <None Include="DMooreDataSet.xsc">
+      <DependentUpon>DMooreDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet.xss">
+      <DependentUpon>DMooreDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet1.xsc">
+      <DependentUpon>DMooreDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet1.xss">
+      <DependentUpon>DMooreDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet10.xsc">
+      <DependentUpon>DMooreDataSet10.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet10.xss">
+      <DependentUpon>DMooreDataSet10.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet11.xsc">
+      <DependentUpon>DMooreDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet11.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet11.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet11.xss">
+      <DependentUpon>DMooreDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet12.xsc">
+      <DependentUpon>DMooreDataSet12.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet12.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet12.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet12.xss">
+      <DependentUpon>DMooreDataSet12.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet13.xsc">
+      <DependentUpon>DMooreDataSet13.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet13.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet13.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet13.xss">
+      <DependentUpon>DMooreDataSet13.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet14.xsc">
+      <DependentUpon>DMooreDataSet14.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet14.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet14.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet14.xss">
+      <DependentUpon>DMooreDataSet14.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet15.xsc">
+      <DependentUpon>DMooreDataSet15.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet15.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet15.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet15.xss">
+      <DependentUpon>DMooreDataSet15.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet16.xsc">
+      <DependentUpon>DMooreDataSet16.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet16.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet16.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet16.xss">
+      <DependentUpon>DMooreDataSet16.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet17.xsc">
+      <DependentUpon>DMooreDataSet17.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet17.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet17.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet17.xss">
+      <DependentUpon>DMooreDataSet17.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet18.xsc">
+      <DependentUpon>DMooreDataSet18.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet18.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet18.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet18.xss">
+      <DependentUpon>DMooreDataSet18.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet19.xsc">
+      <DependentUpon>DMooreDataSet19.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet19.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet19.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet19.xss">
+      <DependentUpon>DMooreDataSet19.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet2.xsc">
+      <DependentUpon>DMooreDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet2.xss">
+      <DependentUpon>DMooreDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet20.xsc">
+      <DependentUpon>DMooreDataSet20.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet20.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet20.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet20.xss">
+      <DependentUpon>DMooreDataSet20.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet3.xsc">
+      <DependentUpon>DMooreDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet3.xss">
+      <DependentUpon>DMooreDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet4.xsc">
+      <DependentUpon>DMooreDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet4.xss">
+      <DependentUpon>DMooreDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet5.xsc">
+      <DependentUpon>DMooreDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet5.xss">
+      <DependentUpon>DMooreDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet6.xsc">
+      <DependentUpon>DMooreDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet6.xss">
+      <DependentUpon>DMooreDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet7.xsc">
+      <DependentUpon>DMooreDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet7.xss">
+      <DependentUpon>DMooreDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet8.xsc">
+      <DependentUpon>DMooreDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet8.xss">
+      <DependentUpon>DMooreDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet9.xsc">
+      <DependentUpon>DMooreDataSet9.xsd</DependentUpon>
+    </None>
+    <None Include="DMooreDataSet9.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DMooreDataSet9.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DMooreDataSet9.xss">
+      <DependentUpon>DMooreDataSet9.xsd</DependentUpon>
+    </None>
+    <None Include="Invoice1.xsc">
+      <DependentUpon>Invoice1.xsd</DependentUpon>
+    </None>
+    <None Include="Invoice1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Invoice1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Invoice1.xss">
+      <DependentUpon>Invoice1.xsd</DependentUpon>
+    </None>
+    <None Include="Invoice3.xsc">
+      <DependentUpon>Invoice3.xsd</DependentUpon>
+    </None>
+    <None Include="Invoice3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Invoice3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Invoice3.xss">
+      <DependentUpon>Invoice3.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backgroundv2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logomain.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logoutbtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\homeicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sidebarbtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\homebtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\viewbooking.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paintbrush.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\createbookingicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addstaff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search btn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search btn1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backbtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bluebackgroundv1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\showhidepasswordicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\showhidepasswordiconv2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hiddenpassword.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\showpasswordicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editperson.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deleteperson.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backgroundv4.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backgroundv5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view staff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notificaitonbell.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notificaitonbellv2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\xbutton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\!button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pods.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\booking.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\courses.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deleteicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\restart.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pendingbookingsicon.png" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
